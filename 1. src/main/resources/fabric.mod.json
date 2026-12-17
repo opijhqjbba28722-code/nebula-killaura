@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nebula_killaura",
+  "version": "${version}",
+  "name": "Nebula KillAura",
+  "description": "Client-side KillAura module for Fabric 1.21.4.",
+  "authors": ["Nebula"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nebula.client.NebulaClient"
+    ]
+  },
+  "mixins": [
+    "nebula_killaura.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
